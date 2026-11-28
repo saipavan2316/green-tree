@@ -1,0 +1,485 @@
+/* Home page base styles */
+
+header {
+  margin: 0;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
+  padding: 2rem 1.5rem 1.5rem;
+}
+
+.header>div {
+  flex: none;
+  min-width: 0;
+}
+
+.heading1 p {
+  width: auto;
+}
+
+.list1 {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.list1 a {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+  margin: 0 0 0.5rem;
+}
+
+.donatebutton {
+  padding: 0 2rem 2rem 2rem;
+}
+
+.donatebutton button {
+  padding: 0.625rem;
+  width: 100%;
+  background: #C1F7D5;
+  border: none;
+  outline: none;
+  border-radius: 100px;
+  font-size: 1.125rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+  cursor: pointer;
+}
+
+.box1 {
+  background: url("../assets/home/annie-spratt-135307-unsplash-mobile.png");
+  background-size: cover;
+  min-height: 37.5rem;
+  padding: 2rem 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.box1 h1 {
+  margin: 0;
+  width: 11.25rem;
+  max-width: 100%;
+  text-align: left;
+  font-family: floodstd;
+  font-size: 2.75rem;
+  font-weight: normal;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+.box2 {
+  position: relative;
+  margin: 0;
+  background-color: #FFFFFF;
+  padding: 2.5rem 6% 1.5rem 6%;
+  overflow-wrap: break-word;
+}
+
+.box2 h2 {
+  margin: 0 auto;
+  background-color: #354463;
+  padding: 0.625rem;
+  width: 9.875rem;
+  max-width: 90%;
+  position: absolute;
+  top: -1.25rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #FFFFFF;
+}
+
+.box2 p {
+  margin: 0;
+  text-align: center;
+  font-size: 1.375rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+}
+
+.box2 a {
+  display: block;
+  margin: 2rem 0 0 0;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0;
+  color: #354463;
+}
+
+.box3 {
+  background: #C1F7D5;
+}
+
+.box3 h3 {
+  background: #354463;
+  width: 10rem;
+  margin: 0 auto;
+  padding: 0.625rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #FFFFFF;
+  position: relative;
+  top: -1.25rem;
+}
+
+.grid1 {
+  padding: 2rem 2rem 4rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1.75rem;
+}
+
+.grid1 h2 {
+  margin: 0;
+  text-align: left;
+  font-size: 1.125rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+}
+
+.grid1 p {
+  margin: 0;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: -0.01rem;
+  color: #354463;
+}
+
+.box4 {
+  padding: 2rem;
+  background: #354463;
+}
+
+.box4 h3 {
+  background: #FFFFFF;
+  width: 10rem;
+  padding: 0.625rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #354463;
+}
+
+.box4 h2 {
+  text-align: center;
+  font-size: 1.375rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  margin-bottom: 4.375rem;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 4rem;
+}
+
+.grid2 div {
+  background: #FFFFFF;
+  padding: 2rem 2.1875rem;
+  position: relative;
+}
+
+.grid2 div img {
+  width: 15.5rem;
+  height: 11rem;
+  position: absolute;
+  top: -1.875rem;
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.grid2 div h2 {
+  margin: 8.75rem 0 0 0;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+}
+
+.grid2 div p {
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: -0.01rem;
+  color: #354463;
+  margin: 1.25rem 0 0 0;
+}
+
+.grid2 div button {
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  display: block;
+  margin: 2rem auto 0 auto;
+  width: 9.5rem;
+  padding: 0.625rem;
+  background: #C1F7D5;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+  cursor: pointer;
+}
+
+.box5 {
+  padding: 4rem 2rem 2rem 2rem;
+  background: url("../assets/home/did-you-know-background-mobile.png") center top no-repeat;
+  background-size: cover;
+}
+
+.box5 h1 {
+  text-align: left;
+  font-family: floodstd;
+  font-size: 2.75rem;
+  font-weight: normal;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  margin: 0;
+  padding-right: 0.625rem;
+}
+
+.box5 button {
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  background: #C1F7D5;
+  padding: 0.625rem;
+  margin-top: 1.75rem;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+  cursor: pointer;
+}
+
+.box5 h3 {
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #FFFFFF;
+  background: #354463;
+  padding: 0.625rem;
+  width: 10rem;
+  margin: 3.125rem auto 0 auto;
+  position: relative;
+  bottom: -0.9375rem;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.grid3 div {
+  background: #FFFFFF;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  grid-template-rows: 38px auto;
+  padding-right: 1rem;
+}
+
+.grid3 div h2 {
+  margin: 0;
+  text-align: left;
+  font-size: 1.375rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+}
+
+.grid3 div div {
+  background: #C1F7D5;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid3 div div:last-child {
+  margin-top: 0.5rem;
+}
+
+.twitter {
+  width: 16px;
+  height: 13px;
+}
+
+.facebook {
+  width: 8px;
+  height: 16px;
+}
+
+.grid3 div p {
+  font-size: 0.875rem;
+  color: #354463;
+  margin: 0;
+}
+
+.box6 {
+  padding: 2rem;
+}
+
+.box6 h3 {
+  background: #354463;
+  padding: 0.625rem;
+  width: 10rem;
+  margin: 0 auto;
+  position: relative;
+  bottom: -1.25rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #FFFFFF;
+}
+
+.box6 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.box6 div {
+  background: #354463;
+  padding: 2rem;
+  margin: 1.875rem 0 0 0;
+}
+
+.box6 div h2 {
+  text-align: center;
+  font-size: 1.375rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.box6 div p {
+  text-align: center;
+  font-size: 0.6875rem;
+  font-weight: normal;
+  letter-spacing: 0.028rem;
+  color: #FFFFFF;
+  margin: 2rem 0 0 0;
+}
+
+.box6 button {
+  width: 9.75rem;
+  border: none;
+  border-radius: 20px;
+  background: #C1F7D5;
+  padding: 0.625rem;
+  display: block;
+  margin: 2rem auto 0 auto;
+  font-size: 1.125rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+  cursor: pointer;
+}
+
+.box7 {
+  padding: 2rem;
+  background: #354463;
+}
+
+.box7 h1 {
+  text-align: center;
+  font-family: floodstd;
+  font-size: 2.75rem;
+  font-weight: normal;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+.box7 h3 {
+  background: #FFFFFF;
+  padding: 0.625rem;
+  width: 10rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: normal;
+  letter-spacing: 0.035rem;
+  color: #354463;
+  position: relative;
+  bottom: -0.9375rem;
+}
+
+.box7 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.box7 h2 {
+  text-align: center;
+  font-size: 1.375rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  margin: 2rem 0;
+}
+
+.box7 p {
+  font-size: 0.875rem;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+}
+
+.box7 button {
+  font-size: 1.125rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #354463;
+  width: 9.75rem;
+  background: #C1F7D5;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  padding: 0.625rem;
+  display: block;
+  margin: 2rem auto 0 auto;
+  cursor: pointer;
+}
+
+.box7 .button1 {
+  margin-bottom: 1.75rem;
+}
+
+.box10 {
+  display: none;
+}

@@ -1,0 +1,716 @@
+/* Tab responsive styles */
+
+/* styles.css */
+@media (min-width: 48rem) {
+  .box8 {
+    padding: 3.5rem 4rem;
+  }
+
+  .box8 form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 2rem;
+    row-gap: 1.5rem;
+    align-items: center;
+  }
+
+  .box8 form label {
+    grid-column: 1 / -1;
+    font-size: 1.375rem;
+    max-width: 28rem;
+    margin-bottom: 0;
+  }
+
+  .box8 form input {
+    grid-column: 1;
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    border-radius: 25px;
+    font-size: 0.9375rem;
+  }
+
+  .box8 form button {
+    grid-column: 2;
+    padding: 0.875rem 2.5rem;
+    border-radius: 25px;
+  }
+
+  .box9 {
+    padding: 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 3rem;
+    row-gap: 3.5rem;
+    align-items: start;
+  }
+
+  .grid4 {
+    display: contents;
+  }
+
+  .textbox1 {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 1.125rem;
+    width: 8rem;
+  }
+
+  .textbox2 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .textbox3 {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .textbox4 {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .textbox5 {
+    grid-column: 3;
+    grid-row: 2;
+    text-align: left;
+    margin: 0;
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+}
+
+/* home.css */
+@media (min-width: 48rem) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.125rem 3rem;
+  }
+
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    padding: 0;
+  }
+
+  .header div {
+    flex: initial;
+  }
+
+  .heading1 p {
+    width: 10rem;
+    font-size: 1.375rem;
+    line-height: 1.15;
+  }
+
+  .list1 {
+    display: flex;
+    gap: 2.5rem;
+    margin: 0;
+  }
+
+  .list1 a {
+    display: inline-block;
+    margin-left: 0;
+    margin-bottom: 0;
+  }
+
+  .donatebutton {
+    padding: 0;
+  }
+
+  .donatebutton button {
+    width: 10rem;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .box1 {
+    background: url("../assets/home/annie-spratt-135307-unsplash-tab.png") center top no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3rem;
+    min-height: 43rem;
+    padding: 2.5rem 3rem 4rem 3rem;
+  }
+
+  .box1 h1 {
+    position: static;
+    width: 14rem;
+    font-size: 3rem;
+  }
+
+  .box2 {
+    position: relative;
+    bottom: auto;
+    margin: 0;
+    padding: 3.5rem 3.5rem 3rem 3.5rem;
+  }
+
+  .box2 h2 {
+    left: 3.5rem;
+    right: auto;
+    margin: 0;
+  }
+
+  .box2 p {
+    text-align: left;
+    font-size: 2.25rem;
+    line-height: 1.25;
+  }
+
+  .box2 a {
+    text-align: left;
+    margin: 2rem 0 0 0;
+  }
+
+  .box4 {
+    padding: 3rem;
+  }
+
+  .box4 h3 {
+    margin: 0;
+  }
+
+  .box4 h2 {
+    text-align: left;
+    font-size: 1.75rem;
+    margin-bottom: 4.5rem;
+  }
+
+  .grid2 {
+    grid-template-rows: auto;
+    gap: 3.5rem;
+  }
+
+  .grid2 div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.5rem;
+    row-gap: 0;
+    padding: 2rem 2.5rem;
+    align-items: start;
+  }
+
+  .grid2 div img {
+    position: static;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 320 / 224;
+    object-fit: cover;
+    margin: -3.75rem 0 0 0;
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+
+  .grid2 div h2 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: left;
+    font-size: 1.375rem;
+  }
+
+  .grid2 div p {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    margin: 0.75rem 0 0 0;
+    text-align: left;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .grid2 div button {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: end;
+    align-self: end;
+    margin: 1.5rem 0 0 0;
+  }
+
+  .box5 {
+    background: url("../assets/home/did-you-know-background.png") left bottom no-repeat;
+    background-size: cover;
+    padding: 4rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+
+  .box5 h1 {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    font-size: 2.75rem;
+    line-height: 1.15;
+    padding-right: 0;
+  }
+
+  .box5 button {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    align-self: start;
+    margin-top: 1.75rem;
+    padding: 0.75rem 1.75rem;
+  }
+
+  .box5 h3 {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+    margin: 0 0 -1.125rem 2rem;
+    position: relative;
+    top: 0;
+    bottom: auto;
+    z-index: 1;
+  }
+
+  .grid3 {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    grid-template-rows: auto;
+    gap: 1.5rem;
+  }
+
+  .grid3 div {
+    padding: 1.75rem 1.5rem 1.75rem 2rem;
+    grid-template-rows: auto auto;
+    row-gap: 0.5rem;
+  }
+
+  .grid3 div h2 {
+    font-size: 2.25rem;
+  }
+
+  .grid3 div div {
+    justify-self: end;
+  }
+
+  .grid3 div p {
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+
+  .box6 {
+    padding: 2rem 4rem 4rem 4rem;
+  }
+
+  .box6 h3 {
+    margin: 0 0 0 4rem;
+    position: relative;
+    bottom: -1.125rem;
+    z-index: 1;
+  }
+
+  .box6 img {
+    width: 90%;
+    max-width: 36rem;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    height: auto;
+    margin: 0;
+  }
+
+  .box6 div {
+    padding: 2.5rem 3.5rem;
+    margin: -4rem 0 0 4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .box6 div h2 {
+    text-align: left;
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+
+  .box6 div p {
+    text-align: left;
+    margin: 1.5rem 0 0 0;
+  }
+
+  .box6 button {
+    margin: 2rem 0 0 4rem;
+    font-size: 1rem;
+  }
+
+  .box7 {
+    display: none;
+  }
+
+  .box10 {
+    display: block;
+    padding: 4rem;
+    background: #354463;
+  }
+
+  .box10 h1 {
+    text-align: left;
+    font-family: floodstd;
+    font-size: 2.75rem;
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 0;
+    color: #FFFFFF;
+    margin: 0 0 3rem 0;
+    width: 90%;
+  }
+
+  .box10 .grid10 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 3rem;
+    row-gap: 4rem;
+    align-items: start;
+  }
+
+  .box10 .grid10 img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+  }
+
+  .box10 h3 {
+    background: #FFFFFF;
+    padding: 0.625rem;
+    width: 10rem;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: normal;
+    letter-spacing: 0.035rem;
+    color: #354463;
+  }
+
+  .box10 h2 {
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.25;
+    letter-spacing: 0;
+    color: #FFFFFF;
+    margin: 0 0 1.25rem 0;
+  }
+
+  .box10 p {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: #FFFFFF;
+    text-align: left;
+    margin: 0 0 2rem 0;
+  }
+
+  .box10 button {
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 0;
+    color: #354463;
+    width: 9.75rem;
+    background: #C1F7D5;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    padding: 0.625rem;
+    display: block;
+    margin: 0;
+    cursor: pointer;
+  }
+}
+
+/* about.css */
+@media (min-width: 48rem) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.125rem 3rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 0;
+  }
+
+  .heading1 p {
+    width: 10rem;
+    font-size: 1.375rem;
+    line-height: 1.15;
+  }
+
+  .list1 {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .donatebutton {
+    width: auto;
+  }
+
+  .donatebutton button {
+    width: auto;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .ab-hero {
+    background: url("../assets/about-us/annie-spratt-427339-unsplash-tab.png") center top no-repeat;
+    background-size: cover;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 43.375rem;
+    padding: 3.5rem 3rem;
+    gap: 4rem;
+  }
+
+  .ab-hero h1 {
+    font-size: 2.75rem;
+    line-height: 1.05;
+    margin: 0;
+    flex: 0 0 auto;
+  }
+
+  .ab-issue-card {
+    width: 88%;
+    min-width: 0;
+    margin: 0;
+    align-self: flex-start;
+    padding: 2.5rem 3.5rem 3rem 3.5rem;
+    position: relative;
+    top: 0;
+    z-index: 2;
+  }
+
+  .ab-issue-card h2 {
+    font-size: 0.875rem;
+    text-align: left;
+    display: table;
+    width: auto;
+    margin: -3.5rem 0 2rem 0;
+  }
+
+  .ab-issue-card p {
+    font-size: 1.5rem;
+    text-align: left;
+    line-height: 1.45;
+  }
+
+  .ab-mission {
+    padding: 4rem 3rem;
+  }
+
+  .ab-mission>h2 {
+    font-size: 2rem;
+    text-align: left;
+  }
+
+  .ab-mission>h3 {
+    display: inline-block;
+    margin: 0 0 2rem 0;
+  }
+
+  .ab-values-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem 2rem;
+  }
+
+  .ab-team {
+    padding: 4rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    row-gap: 2rem;
+    align-items: start;
+  }
+
+  .ab-team>h3 {
+    grid-column: 1 / -1;
+    justify-self: start;
+    display: inline-block;
+    margin: 0;
+  }
+
+  .ab-team>h2,
+  .ab-team>p {
+    text-align: left;
+  }
+
+  .ab-team>h2 {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 2.25rem;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .ab-team>p {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0.25rem 0 1.5rem 0;
+  }
+
+  .ab-team-grid {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem 3.5rem;
+  }
+
+  .ab-team-grid div p {
+    font-size: 0.875rem;
+    padding: 0.875rem 1.25rem;
+    margin: -1.5rem -1.5rem 0 1.5rem;
+  }
+
+  .ab-impact {
+    background: #354463 url("../assets/about-us/stats-image.png") center center no-repeat;
+    background-size: cover;
+    padding: 4rem 3rem;
+  }
+
+  .ab-impact>h2 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .ab-impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  .ab-history {
+    padding: 4rem 0 4rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    row-gap: 3rem;
+    column-gap: 2rem;
+  }
+
+  .ab-history>h2 {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 2.75rem;
+    text-align: left;
+    margin: 0;
+  }
+
+  .ab-carousel {
+    display: contents;
+  }
+
+  .ab-arrow {
+    grid-column: 2;
+    grid-row: 1;
+    position: static;
+    margin-right: 3rem;
+  }
+
+  .ab-carousel-track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    gap: 2rem;
+    padding-right: 3rem;
+  }
+
+  .ab-slide {
+    flex: 0 0 44%;
+  }
+
+  .ab-year {
+    margin: 0 0 -1.25rem 1.75rem;
+  }
+
+  .ab-card-text {
+    text-align: left;
+    padding: 2rem 1.75rem;
+  }
+
+  .ab-card-text button {
+    margin: 0;
+  }
+
+  .ab-dots {
+    display: none;
+  }
+}
+
+/* donation.css */
+@media (min-width: 48rem) {
+  .donation-page .heading1 {
+    font-size: 1.375rem;
+    width: 10rem;
+    margin: 1.5rem auto;
+  }
+
+  .donation-page .heading2 {
+    display: block;
+    width: 100%;
+    max-width: none;
+    border: none;
+
+    font-size: 3rem;
+    line-height: 1.2;
+    text-align: center;
+
+    padding: 1rem 1.5rem;
+    margin: 0 auto;
+  }
+
+  .donation-page .mobile-break {
+    display: none;
+  }
+
+  .donation-page .box1 {
+    padding: 3rem 4.5rem 4rem;
+  }
+
+  .donation-page form {
+    padding: 2.5rem 3rem;
+    margin: 0;
+  }
+
+  .donation-page form h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .donation-page .desc {
+    font-size: 1.375rem;
+    margin-top: 2rem;
+  }
+
+  .donation-page .form-actions {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2.5rem;
+  }
+
+  .donation-page form button {
+    width: auto;
+    display: inline-block;
+    margin: 0;
+    padding: 1rem 2.25rem;
+    font-size: 1.125rem;
+  }
+
+  .donation-page form a {
+    margin: 0;
+    font-size: 0.875rem;
+  }
+}
