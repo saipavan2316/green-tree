@@ -1,5 +1,9 @@
 # The Green Trees Initiative
 
+## Live Demo
+
+[View Green Tree Initiative Website](https://green-tree-initiative23.netlify.app/)
+
 A responsive nonprofit website focused on slowing climate change and creating sustainable opportunities for women in developing nations.
 
 ## Pages
